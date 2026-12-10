@@ -1,2 +1,5 @@
-# cs161-encrypted-file-storage
-UC Berkeley CS 161 project: encrypted Go file storage and sharing with signed invitations and key rotation.
+# Encrypted File Storage and Sharing
+
+CS 161 · Go · Spring 2023
+
+A multi-user file-sharing client with authenticated encryption, signed sharing invitations, and key rotation on revocation. The implementation and tests are in client/ and client_test/.
